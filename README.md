@@ -6,6 +6,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 ## Array
 |  |
 | ------- |
+| [0139-word-break](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0198-house-robber) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0744-find-smallest-letter-greater-than-target) |
 ## Binary Search
@@ -19,12 +20,14 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 | [0022-generate-parentheses](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0022-generate-parentheses) |
 | [0038-count-and-say](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0038-count-and-say) |
 | [0091-decode-ways](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0091-decode-ways) |
+| [0139-word-break](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0139-word-break) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0022-generate-parentheses) |
 | [0091-decode-ways](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0091-decode-ways) |
 | [0095-unique-binary-search-trees-ii](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0095-unique-binary-search-trees-ii) |
+| [0139-word-break](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0198-house-robber) |
 ## Backtracking
 |  |
@@ -69,4 +72,20 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 |  |
 | ------- |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+## Hash Table
+|  |
+| ------- |
+| [0139-word-break](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0139-word-break) |
+## Trie
+|  |
+| ------- |
+| [0139-word-break](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0139-word-break) |
+## Memoization
+|  |
+| ------- |
+| [0139-word-break](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0139-word-break) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
