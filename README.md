@@ -40,18 +40,22 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 | ------- |
 | [0095-unique-binary-search-trees-ii](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0095-unique-binary-search-trees-ii) |
 | [0098-validate-binary-search-tree](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0098-validate-binary-search-tree) |
+| [0099-recover-binary-search-tree](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0099-recover-binary-search-tree) |
 ## Binary Search Tree
 |  |
 | ------- |
 | [0095-unique-binary-search-trees-ii](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0095-unique-binary-search-trees-ii) |
 | [0098-validate-binary-search-tree](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0098-validate-binary-search-tree) |
+| [0099-recover-binary-search-tree](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0099-recover-binary-search-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0095-unique-binary-search-trees-ii](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0095-unique-binary-search-trees-ii) |
 | [0098-validate-binary-search-tree](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0098-validate-binary-search-tree) |
+| [0099-recover-binary-search-tree](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0099-recover-binary-search-tree) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0098-validate-binary-search-tree) |
+| [0099-recover-binary-search-tree](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0099-recover-binary-search-tree) |
 <!---LeetCode Topics End-->
