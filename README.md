@@ -8,10 +8,12 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 | ------- |
 | [0139-word-break](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0198-house-robber) |
+| [0300-longest-increasing-subsequence](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0300-longest-increasing-subsequence) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0744-find-smallest-letter-greater-than-target) |
 ## Binary Search
 |  |
 | ------- |
+| [0300-longest-increasing-subsequence](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0300-longest-increasing-subsequence) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0744-find-smallest-letter-greater-than-target) |
 ## String
 |  |
@@ -29,6 +31,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 | [0095-unique-binary-search-trees-ii](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0095-unique-binary-search-trees-ii) |
 | [0139-word-break](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0198-house-robber) |
+| [0300-longest-increasing-subsequence](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0300-longest-increasing-subsequence) |
 ## Backtracking
 |  |
 | ------- |
@@ -88,4 +91,8 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 |  |
 | ------- |
 | [0139-word-break](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0139-word-break) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0300-longest-increasing-subsequence](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0300-longest-increasing-subsequence) |
 <!---LeetCode Topics End-->
