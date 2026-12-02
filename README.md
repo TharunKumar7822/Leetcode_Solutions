@@ -97,4 +97,8 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0300-longest-increasing-subsequence) |
+## Database
+|  |
+| ------- |
+| [0182-duplicate-emails](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0182-duplicate-emails) |
 <!---LeetCode Topics End-->
