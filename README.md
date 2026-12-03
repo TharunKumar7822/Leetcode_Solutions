@@ -9,6 +9,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 | [0139-word-break](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0198-house-robber) |
 | [0300-longest-increasing-subsequence](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0300-longest-increasing-subsequence) |
+| [0313-super-ugly-number](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0313-super-ugly-number) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0744-find-smallest-letter-greater-than-target) |
 ## Binary Search
 |  |
@@ -33,6 +34,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 | [0139-word-break](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0198-house-robber) |
 | [0300-longest-increasing-subsequence](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0300-longest-increasing-subsequence) |
+| [0313-super-ugly-number](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0313-super-ugly-number) |
 ## Backtracking
 |  |
 | ------- |
@@ -114,4 +116,8 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 |  |
 | ------- |
 | [0310-minimum-height-trees](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0310-minimum-height-trees) |
+## Math
+|  |
+| ------- |
+| [0313-super-ugly-number](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0313-super-ugly-number) |
 <!---LeetCode Topics End-->
