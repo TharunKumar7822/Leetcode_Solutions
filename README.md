@@ -124,4 +124,24 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 |  |
 | ------- |
 | [0313-super-ugly-number](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0313-super-ugly-number) |
+## Two Pointers
+|  |
+| ------- |
+| [0295-find-median-from-data-stream](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0295-find-median-from-data-stream) |
+## Design
+|  |
+| ------- |
+| [0295-find-median-from-data-stream](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0295-find-median-from-data-stream) |
+## Sorting
+|  |
+| ------- |
+| [0295-find-median-from-data-stream](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0295-find-median-from-data-stream) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0295-find-median-from-data-stream](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0295-find-median-from-data-stream) |
+## Data Stream
+|  |
+| ------- |
+| [0295-find-median-from-data-stream](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0295-find-median-from-data-stream) |
 <!---LeetCode Topics End-->
