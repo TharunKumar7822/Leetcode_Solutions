@@ -52,6 +52,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 | [0098-validate-binary-search-tree](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0098-validate-binary-search-tree) |
 | [0099-recover-binary-search-tree](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0099-recover-binary-search-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0199-binary-tree-right-side-view](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0199-binary-tree-right-side-view) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -66,11 +67,13 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 | [0098-validate-binary-search-tree](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0098-validate-binary-search-tree) |
 | [0099-recover-binary-search-tree](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0099-recover-binary-search-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0199-binary-tree-right-side-view](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0199-binary-tree-right-side-view) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0098-validate-binary-search-tree) |
 | [0099-recover-binary-search-tree](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0099-recover-binary-search-tree) |
+| [0199-binary-tree-right-side-view](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0199-binary-tree-right-side-view) |
 | [0310-minimum-height-trees](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0310-minimum-height-trees) |
 ## Linked List
 |  |
@@ -107,6 +110,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 ## Breadth-First Search
 |  |
 | ------- |
+| [0199-binary-tree-right-side-view](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0199-binary-tree-right-side-view) |
 | [0310-minimum-height-trees](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0310-minimum-height-trees) |
 ## Graph Theory
 |  |
