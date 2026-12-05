@@ -80,6 +80,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 |  |
 | ------- |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0355-design-twitter](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0355-design-twitter) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -89,6 +90,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 | ------- |
 | [0139-word-break](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0139-word-break) |
 | [0299-bulls-and-cows](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0299-bulls-and-cows) |
+| [0355-design-twitter](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0355-design-twitter) |
 ## Trie
 |  |
 | ------- |
@@ -134,6 +136,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 |  |
 | ------- |
 | [0295-find-median-from-data-stream](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0295-find-median-from-data-stream) |
+| [0355-design-twitter](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0355-design-twitter) |
 ## Sorting
 |  |
 | ------- |
@@ -142,6 +145,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 |  |
 | ------- |
 | [0295-find-median-from-data-stream](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0295-find-median-from-data-stream) |
+| [0355-design-twitter](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0355-design-twitter) |
 ## Data Stream
 |  |
 | ------- |
