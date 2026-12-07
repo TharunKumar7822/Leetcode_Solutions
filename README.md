@@ -77,6 +77,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 | [0099-recover-binary-search-tree](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0099-recover-binary-search-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0199-binary-tree-right-side-view) |
 | [0310-minimum-height-trees](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0310-minimum-height-trees) |
+| [0365-water-and-jug-problem](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0365-water-and-jug-problem) |
 ## Linked List
 |  |
 | ------- |
@@ -117,6 +118,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 | ------- |
 | [0199-binary-tree-right-side-view](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0199-binary-tree-right-side-view) |
 | [0310-minimum-height-trees](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0310-minimum-height-trees) |
+| [0365-water-and-jug-problem](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0365-water-and-jug-problem) |
 ## Graph Theory
 |  |
 | ------- |
@@ -129,6 +131,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 |  |
 | ------- |
 | [0313-super-ugly-number](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0313-super-ugly-number) |
+| [0365-water-and-jug-problem](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0365-water-and-jug-problem) |
 ## Two Pointers
 |  |
 | ------- |
@@ -163,4 +166,20 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 |  |
 | ------- |
 | [0289-game-of-life](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0289-game-of-life) |
+## Bézout's Lemma
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0365-water-and-jug-problem) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0365-water-and-jug-problem) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0365-water-and-jug-problem) |
+## Extended Euclidean Algorithm
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0365-water-and-jug-problem) |
 <!---LeetCode Topics End-->
