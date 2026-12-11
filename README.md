@@ -12,6 +12,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 | [0198-house-robber](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0198-house-robber) |
 | [0289-game-of-life](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0289-game-of-life) |
 | [0300-longest-increasing-subsequence](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0300-longest-increasing-subsequence) |
+| [0307-range-sum-query-mutable](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0307-range-sum-query-mutable) |
 | [0313-super-ugly-number](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0313-super-ugly-number) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0744-find-smallest-letter-greater-than-target) |
 ## Binary Search
@@ -99,6 +100,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 | ------- |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0148-sort-list](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0148-sort-list) |
+| [0307-range-sum-query-mutable](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0307-range-sum-query-mutable) |
 ## Hash Table
 |  |
 | ------- |
@@ -156,6 +158,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 |  |
 | ------- |
 | [0295-find-median-from-data-stream](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0295-find-median-from-data-stream) |
+| [0307-range-sum-query-mutable](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0307-range-sum-query-mutable) |
 | [0355-design-twitter](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0355-design-twitter) |
 ## Sorting
 |  |
@@ -220,4 +223,16 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0148-sort-list) |
+## Binary Indexed Tree
+|  |
+| ------- |
+| [0307-range-sum-query-mutable](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0307-range-sum-query-mutable) |
+## Segment Tree
+|  |
+| ------- |
+| [0307-range-sum-query-mutable](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0307-range-sum-query-mutable) |
+## Sqrt Decomposition
+|  |
+| ------- |
+| [0307-range-sum-query-mutable](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0307-range-sum-query-mutable) |
 <!---LeetCode Topics End-->
