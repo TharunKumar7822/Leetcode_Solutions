@@ -7,6 +7,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 |  |
 | ------- |
 | [0045-jump-game-ii](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0045-jump-game-ii) |
+| [0047-permutations-ii](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0047-permutations-ii) |
 | [0078-subsets](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0078-subsets) |
 | [0139-word-break](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0198-house-robber) |
@@ -52,6 +53,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0022-generate-parentheses) |
+| [0047-permutations-ii](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0047-permutations-ii) |
 | [0078-subsets](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0078-subsets) |
 | [0095-unique-binary-search-trees-ii](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0095-unique-binary-search-trees-ii) |
 | [0131-palindrome-partitioning](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0131-palindrome-partitioning) |
@@ -169,6 +171,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 ## Sorting
 |  |
 | ------- |
+| [0047-permutations-ii](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0047-permutations-ii) |
 | [0147-insertion-sort-list](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0147-insertion-sort-list) |
 | [0148-sort-list](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0148-sort-list) |
 | [0295-find-median-from-data-stream](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0295-find-median-from-data-stream) |
