@@ -163,6 +163,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 | [0313-super-ugly-number](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0313-super-ugly-number) |
 | [0365-water-and-jug-problem](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0365-water-and-jug-problem) |
 | [0371-sum-of-two-integers](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0371-sum-of-two-integers) |
+| [0390-elimination-game](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0390-elimination-game) |
 | [0509-fibonacci-number](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0509-fibonacci-number) |
 ## Two Pointers
 |  |
@@ -222,6 +223,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 ## Recursion
 |  |
 | ------- |
+| [0390-elimination-game](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0390-elimination-game) |
 | [0509-fibonacci-number](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0509-fibonacci-number) |
 ## Bit Manipulation
 |  |
