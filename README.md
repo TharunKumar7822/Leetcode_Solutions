@@ -17,6 +17,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 | [0307-range-sum-query-mutable](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0307-range-sum-query-mutable) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0313-super-ugly-number](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0313-super-ugly-number) |
+| [0391-perfect-rectangle](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0391-perfect-rectangle) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0744-find-smallest-letter-greater-than-target) |
 ## Binary Search
 |  |
@@ -120,6 +121,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 | [0139-word-break](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0139-word-break) |
 | [0299-bulls-and-cows](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0299-bulls-and-cows) |
 | [0355-design-twitter](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0355-design-twitter) |
+| [0391-perfect-rectangle](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0391-perfect-rectangle) |
 ## Trie
 |  |
 | ------- |
@@ -164,6 +166,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 | [0365-water-and-jug-problem](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0365-water-and-jug-problem) |
 | [0371-sum-of-two-integers](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0371-sum-of-two-integers) |
 | [0390-elimination-game](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0390-elimination-game) |
+| [0391-perfect-rectangle](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0391-perfect-rectangle) |
 | [0509-fibonacci-number](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0509-fibonacci-number) |
 ## Two Pointers
 |  |
@@ -255,4 +258,12 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 |  |
 | ------- |
 | [0307-range-sum-query-mutable](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0307-range-sum-query-mutable) |
+## Geometry
+|  |
+| ------- |
+| [0391-perfect-rectangle](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0391-perfect-rectangle) |
+## Sweep Line
+|  |
+| ------- |
+| [0391-perfect-rectangle](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0391-perfect-rectangle) |
 <!---LeetCode Topics End-->
