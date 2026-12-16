@@ -29,6 +29,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 | ------- |
 | [0006-zigzag-conversion](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0006-zigzag-conversion) |
 | [0022-generate-parentheses](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0022-generate-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0032-longest-valid-parentheses) |
 | [0038-count-and-say](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0038-count-and-say) |
 | [0091-decode-ways](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0091-decode-ways) |
 | [0097-interleaving-string](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0097-interleaving-string) |
@@ -40,6 +41,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0022-generate-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0032-longest-valid-parentheses) |
 | [0045-jump-game-ii](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0045-jump-game-ii) |
 | [0091-decode-ways](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0091-decode-ways) |
 | [0095-unique-binary-search-trees-ii](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0095-unique-binary-search-trees-ii) |
@@ -65,6 +67,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0022-generate-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0032-longest-valid-parentheses) |
 ## Tree
 |  |
 | ------- |
@@ -242,6 +245,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 ## Stack
 |  |
 | ------- |
+| [0032-longest-valid-parentheses](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0032-longest-valid-parentheses) |
 | [0094-binary-tree-inorder-traversal](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0094-binary-tree-inorder-traversal) |
 ## Merge Sort
 |  |
