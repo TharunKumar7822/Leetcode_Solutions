@@ -19,6 +19,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 | [0313-super-ugly-number](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0313-super-ugly-number) |
 | [0391-perfect-rectangle](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0391-perfect-rectangle) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0744-find-smallest-letter-greater-than-target) |
+| [1130-minimum-cost-tree-from-leaf-values](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/1130-minimum-cost-tree-from-leaf-values) |
 ## Binary Search
 |  |
 | ------- |
@@ -55,6 +56,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0313-super-ugly-number](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0313-super-ugly-number) |
 | [0509-fibonacci-number](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0509-fibonacci-number) |
+| [1130-minimum-cost-tree-from-leaf-values](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/1130-minimum-cost-tree-from-leaf-values) |
 ## Backtracking
 |  |
 | ------- |
@@ -244,11 +246,13 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 |  |
 | ------- |
 | [0045-jump-game-ii](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0045-jump-game-ii) |
+| [1130-minimum-cost-tree-from-leaf-values](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/1130-minimum-cost-tree-from-leaf-values) |
 ## Stack
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0032-longest-valid-parentheses) |
 | [0094-binary-tree-inorder-traversal](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0094-binary-tree-inorder-traversal) |
+| [1130-minimum-cost-tree-from-leaf-values](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/1130-minimum-cost-tree-from-leaf-values) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 ## Merge Sort
 |  |
@@ -274,4 +278,12 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 |  |
 | ------- |
 | [0391-perfect-rectangle](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0391-perfect-rectangle) |
+## Monotonic Stack
+|  |
+| ------- |
+| [1130-minimum-cost-tree-from-leaf-values](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/1130-minimum-cost-tree-from-leaf-values) |
+## Cartesian Tree
+|  |
+| ------- |
+| [1130-minimum-cost-tree-from-leaf-values](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/1130-minimum-cost-tree-from-leaf-values) |
 <!---LeetCode Topics End-->
