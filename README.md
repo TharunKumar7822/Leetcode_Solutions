@@ -38,6 +38,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 | [0139-word-break](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0139-word-break) |
 | [0299-bulls-and-cows](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0299-bulls-and-cows) |
 | [0306-additive-number](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0306-additive-number) |
+| [0678-valid-parenthesis-string](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0678-valid-parenthesis-string) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 ## Dynamic Programming
 |  |
@@ -56,6 +57,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0313-super-ugly-number](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0313-super-ugly-number) |
 | [0509-fibonacci-number](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0509-fibonacci-number) |
+| [0678-valid-parenthesis-string](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0678-valid-parenthesis-string) |
 | [1130-minimum-cost-tree-from-leaf-values](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/1130-minimum-cost-tree-from-leaf-values) |
 ## Backtracking
 |  |
@@ -71,6 +73,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 | ------- |
 | [0022-generate-parentheses](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0032-longest-valid-parentheses) |
+| [0678-valid-parenthesis-string](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0678-valid-parenthesis-string) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 ## Tree
 |  |
@@ -252,6 +255,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 |  |
 | ------- |
 | [0045-jump-game-ii](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0045-jump-game-ii) |
+| [0678-valid-parenthesis-string](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0678-valid-parenthesis-string) |
 | [1130-minimum-cost-tree-from-leaf-values](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/1130-minimum-cost-tree-from-leaf-values) |
 ## Stack
 |  |
@@ -260,6 +264,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 | [0094-binary-tree-inorder-traversal](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0145-binary-tree-postorder-traversal) |
+| [0678-valid-parenthesis-string](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0678-valid-parenthesis-string) |
 | [1130-minimum-cost-tree-from-leaf-values](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/1130-minimum-cost-tree-from-leaf-values) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 ## Merge Sort
