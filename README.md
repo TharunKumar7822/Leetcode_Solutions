@@ -6,6 +6,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0001-two-sum) |
 | [0045-jump-game-ii](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0045-jump-game-ii) |
 | [0047-permutations-ii](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0047-permutations-ii) |
 | [0078-subsets](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0078-subsets) |
@@ -135,6 +136,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0001-two-sum) |
 | [0139-word-break](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0139-word-break) |
 | [0299-bulls-and-cows](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0299-bulls-and-cows) |
 | [0355-design-twitter](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0355-design-twitter) |
