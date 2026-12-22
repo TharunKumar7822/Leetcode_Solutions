@@ -189,6 +189,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 | [0390-elimination-game](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0390-elimination-game) |
 | [0391-perfect-rectangle](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0391-perfect-rectangle) |
 | [0509-fibonacci-number](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0509-fibonacci-number) |
+| [0779-k-th-symbol-in-grammar](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0779-k-th-symbol-in-grammar) |
 ## Two Pointers
 |  |
 | ------- |
@@ -249,12 +250,14 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 | ------- |
 | [0390-elimination-game](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0390-elimination-game) |
 | [0509-fibonacci-number](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0509-fibonacci-number) |
+| [0779-k-th-symbol-in-grammar](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0779-k-th-symbol-in-grammar) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0078-subsets](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0078-subsets) |
 | [0260-single-number-iii](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0260-single-number-iii) |
 | [0371-sum-of-two-integers](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0371-sum-of-two-integers) |
+| [0779-k-th-symbol-in-grammar](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0779-k-th-symbol-in-grammar) |
 ## Greedy
 |  |
 | ------- |
