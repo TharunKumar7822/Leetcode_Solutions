@@ -22,6 +22,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 | [0391-perfect-rectangle](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0391-perfect-rectangle) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [1130-minimum-cost-tree-from-leaf-values](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/1130-minimum-cost-tree-from-leaf-values) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Binary Search
 |  |
 | ------- |
@@ -190,6 +191,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 | [0391-perfect-rectangle](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0391-perfect-rectangle) |
 | [0509-fibonacci-number](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0509-fibonacci-number) |
 | [0779-k-th-symbol-in-grammar](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0779-k-th-symbol-in-grammar) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Two Pointers
 |  |
 | ------- |
@@ -229,6 +231,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 |  |
 | ------- |
 | [0289-game-of-life](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0289-game-of-life) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Bézout's Lemma
 |  |
 | ------- |
@@ -251,6 +254,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 | [0390-elimination-game](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0390-elimination-game) |
 | [0509-fibonacci-number](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0509-fibonacci-number) |
 | [0779-k-th-symbol-in-grammar](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0779-k-th-symbol-in-grammar) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -306,4 +310,8 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 |  |
 | ------- |
 | [1130-minimum-cost-tree-from-leaf-values](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/1130-minimum-cost-tree-from-leaf-values) |
+## Queue
+|  |
+| ------- |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
 <!---LeetCode Topics End-->
