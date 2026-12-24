@@ -11,6 +11,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 | [0045-jump-game-ii](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0045-jump-game-ii) |
 | [0047-permutations-ii](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0047-permutations-ii) |
 | [0078-subsets](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0079-word-search) |
 | [0139-word-break](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0198-house-robber) |
 | [0260-single-number-iii](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0260-single-number-iii) |
@@ -36,6 +37,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 | [0032-longest-valid-parentheses](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0032-longest-valid-parentheses) |
 | [0038-count-and-say](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0038-count-and-say) |
 | [0043-multiply-strings](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0043-multiply-strings) |
+| [0079-word-search](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0079-word-search) |
 | [0091-decode-ways](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0091-decode-ways) |
 | [0097-interleaving-string](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0097-interleaving-string) |
 | [0131-palindrome-partitioning](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0131-palindrome-partitioning) |
@@ -70,6 +72,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 | [0039-combination-sum](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0039-combination-sum) |
 | [0047-permutations-ii](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0047-permutations-ii) |
 | [0078-subsets](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0079-word-search) |
 | [0095-unique-binary-search-trees-ii](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0095-unique-binary-search-trees-ii) |
 | [0131-palindrome-partitioning](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0131-palindrome-partitioning) |
 | [0306-additive-number](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0306-additive-number) |
@@ -115,6 +118,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0079-word-search) |
 | [0094-binary-tree-inorder-traversal](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0098-validate-binary-search-tree) |
 | [0099-recover-binary-search-tree](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0099-recover-binary-search-tree) |
@@ -228,6 +232,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 ## Matrix
 |  |
 | ------- |
+| [0079-word-search](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0079-word-search) |
 | [0289-game-of-life](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0289-game-of-life) |
 ## Simulation
 |  |
