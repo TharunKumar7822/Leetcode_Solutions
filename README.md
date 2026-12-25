@@ -37,6 +37,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 | [0032-longest-valid-parentheses](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0032-longest-valid-parentheses) |
 | [0038-count-and-say](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0038-count-and-say) |
 | [0043-multiply-strings](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0043-multiply-strings) |
+| [0067-add-binary](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0067-add-binary) |
 | [0079-word-search](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0079-word-search) |
 | [0091-decode-ways](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0091-decode-ways) |
 | [0097-interleaving-string](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0097-interleaving-string) |
@@ -189,6 +190,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0043-multiply-strings) |
+| [0067-add-binary](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0067-add-binary) |
 | [0096-unique-binary-search-trees](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0096-unique-binary-search-trees) |
 | [0313-super-ugly-number](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0313-super-ugly-number) |
 | [0365-water-and-jug-problem](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0365-water-and-jug-problem) |
@@ -238,6 +240,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0043-multiply-strings) |
+| [0067-add-binary](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0067-add-binary) |
 | [0289-game-of-life](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0289-game-of-life) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Bézout's Lemma
@@ -266,6 +269,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 ## Bit Manipulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0067-add-binary) |
 | [0078-subsets](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0078-subsets) |
 | [0260-single-number-iii](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0260-single-number-iii) |
 | [0371-sum-of-two-integers](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0371-sum-of-two-integers) |
