@@ -38,6 +38,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 | [0038-count-and-say](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0038-count-and-say) |
 | [0043-multiply-strings](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0067-add-binary) |
+| [0072-edit-distance](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0072-edit-distance) |
 | [0079-word-search](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0079-word-search) |
 | [0091-decode-ways](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0091-decode-ways) |
 | [0097-interleaving-string](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0097-interleaving-string) |
@@ -53,6 +54,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 | [0022-generate-parentheses](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0032-longest-valid-parentheses) |
 | [0045-jump-game-ii](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0045-jump-game-ii) |
+| [0072-edit-distance](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0072-edit-distance) |
 | [0091-decode-ways](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0091-decode-ways) |
 | [0095-unique-binary-search-trees-ii](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0096-unique-binary-search-trees) |
