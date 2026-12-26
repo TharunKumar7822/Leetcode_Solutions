@@ -38,6 +38,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 | [0038-count-and-say](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0038-count-and-say) |
 | [0043-multiply-strings](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0067-add-binary) |
+| [0071-simplify-path](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0071-simplify-path) |
 | [0072-edit-distance](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0072-edit-distance) |
 | [0079-word-search](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0079-word-search) |
 | [0091-decode-ways](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0091-decode-ways) |
@@ -286,6 +287,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0032-longest-valid-parentheses) |
+| [0071-simplify-path](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0071-simplify-path) |
 | [0094-binary-tree-inorder-traversal](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0145-binary-tree-postorder-traversal) |
