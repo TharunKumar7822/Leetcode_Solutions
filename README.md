@@ -24,6 +24,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 | [0744-find-smallest-letter-greater-than-target](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [1130-minimum-cost-tree-from-leaf-values](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/1130-minimum-cost-tree-from-leaf-values) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Binary Search
 |  |
 | ------- |
@@ -332,4 +333,8 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 |  |
 | ------- |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
+## Prefix Sum
+|  |
+| ------- |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 <!---LeetCode Topics End-->
