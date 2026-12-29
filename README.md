@@ -47,6 +47,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 | [0131-palindrome-partitioning](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0131-palindrome-partitioning) |
 | [0139-word-break](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0139-word-break) |
 | [0165-compare-version-numbers](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0165-compare-version-numbers) |
+| [0171-excel-sheet-column-number](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0171-excel-sheet-column-number) |
 | [0299-bulls-and-cows](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0299-bulls-and-cows) |
 | [0306-additive-number](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0306-additive-number) |
 | [0678-valid-parenthesis-string](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0678-valid-parenthesis-string) |
@@ -197,6 +198,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 | [0043-multiply-strings](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0067-add-binary) |
 | [0096-unique-binary-search-trees](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0096-unique-binary-search-trees) |
+| [0171-excel-sheet-column-number](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0171-excel-sheet-column-number) |
 | [0313-super-ugly-number](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0313-super-ugly-number) |
 | [0365-water-and-jug-problem](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0365-water-and-jug-problem) |
 | [0371-sum-of-two-integers](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0371-sum-of-two-integers) |
