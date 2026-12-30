@@ -13,6 +13,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 | [0078-subsets](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0079-word-search) |
 | [0139-word-break](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0139-word-break) |
+| [0179-largest-number](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0179-largest-number) |
 | [0198-house-robber](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0198-house-robber) |
 | [0260-single-number-iii](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0260-single-number-iii) |
 | [0289-game-of-life](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0289-game-of-life) |
@@ -48,6 +49,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 | [0139-word-break](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0139-word-break) |
 | [0165-compare-version-numbers](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0165-compare-version-numbers) |
 | [0171-excel-sheet-column-number](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0171-excel-sheet-column-number) |
+| [0179-largest-number](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0179-largest-number) |
 | [0299-bulls-and-cows](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0299-bulls-and-cows) |
 | [0306-additive-number](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0306-additive-number) |
 | [0678-valid-parenthesis-string](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0678-valid-parenthesis-string) |
@@ -225,6 +227,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 | [0047-permutations-ii](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0047-permutations-ii) |
 | [0147-insertion-sort-list](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0147-insertion-sort-list) |
 | [0148-sort-list](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0148-sort-list) |
+| [0179-largest-number](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0179-largest-number) |
 | [0295-find-median-from-data-stream](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0295-find-median-from-data-stream) |
 ## Heap (Priority Queue)
 |  |
@@ -286,6 +289,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 |  |
 | ------- |
 | [0045-jump-game-ii](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0045-jump-game-ii) |
+| [0179-largest-number](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0179-largest-number) |
 | [0678-valid-parenthesis-string](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0678-valid-parenthesis-string) |
 | [1130-minimum-cost-tree-from-leaf-values](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/1130-minimum-cost-tree-from-leaf-values) |
 ## Stack
