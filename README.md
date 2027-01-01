@@ -55,6 +55,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 | [0402-remove-k-digits](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0402-remove-k-digits) |
 | [0678-valid-parenthesis-string](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0678-valid-parenthesis-string) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
+| [3894-traffic-signal-color](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -210,6 +211,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 | [0509-fibonacci-number](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0509-fibonacci-number) |
 | [0779-k-th-symbol-in-grammar](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0779-k-th-symbol-in-grammar) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
+| [3894-traffic-signal-color](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
@@ -255,6 +257,7 @@ My solutions to LeetCode problems, covering Data Structures, Algorithms, and pro
 | [0067-add-binary](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0067-add-binary) |
 | [0289-game-of-life](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/0289-game-of-life) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
+| [3894-traffic-signal-color](https://github.com/TharunKumar7822/Leetcode_Solutions/tree/master/3894-traffic-signal-color) |
 ## Bézout's Lemma
 |  |
 | ------- |
